@@ -18,7 +18,7 @@
 ## Struktur Folder Repositori
 
 ```text
-Test/
+projek_github/
 ├── release/
 │   └── Kasir_Sederhana.exe    # Aplikasi desktop Windows siap pakai (tanpa perlu install Python)
 ├── assets/
@@ -106,7 +106,7 @@ Pilih salah satu cara berikut sesuai kebutuhan Anda:
 
 Tidak perlu menginstal Python atau library apa pun:
 
-1. Unduh ZIP atau clone repositori dari [github.com/CKVL12/Test](https://github.com/CKVL12/Test).
+1. Unduh ZIP atau clone repositori dari [github.com/CKVL12/projek_github](https://github.com/CKVL12/projek_github).
 2. Pastikan **MySQL di XAMPP** sudah berjalan dan `database/kasir_sederhana.sql` sudah diimpor (lihat **Langkah 1**).
 3. Buka folder [`release/`](release/) dan jalankan **`Kasir_Sederhana.exe`**.
 4. *(Opsional)* Jika MySQL Anda tidak memakai port `3306` atau memakai password, klik tombol **Konfigurasi DB** di pojok kiri bawah sidebar aplikasi, uji koneksi, lalu simpan.
@@ -119,8 +119,8 @@ Tidak perlu menginstal Python atau library apa pun:
 
 1. **Clone repositori dan masuk ke folder proyek:**
    ```powershell
-   git clone https://github.com/CKVL12/Test.git
-   cd Test
+   git clone https://github.com/CKVL12/projek_github.git
+   cd projek_github
    ```
 2. **Buat dan aktifkan virtual environment:**
    ```powershell
