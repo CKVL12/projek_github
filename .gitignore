@@ -1,0 +1,41 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller build artifacts (executable siap pakai ada di folder release/)
+build/
+dist/
+
+# Konfigurasi sensitif & kredensial (jangan pernah upload ke GitHub)
+db_config.json
+**/db_config.json
+.env
+.env.*
+*.pem
+*.key
+
+# File runtime: log & struk PDF hasil transaksi
+logs/*
+!logs/.gitkeep
+receipts/*
+!receipts/.gitkeep
+release/logs/
+release/receipts/
+*.log
+*.log.*
+*.pdf
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
